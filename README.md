@@ -1,2 +1,2 @@
 # delta-new-
-This is a new class in Git and GitHub
+This is a new class in Git and GitHub?
